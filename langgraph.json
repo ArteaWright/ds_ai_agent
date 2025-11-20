@@ -1,0 +1,7 @@
+{
+  "dependencies": ["langchain", "langchain-ollama", "langgraph"],
+  "graphs": {
+    "weather_agent": "./weather_agent/agent.py:agent"
+  }
+}
+
